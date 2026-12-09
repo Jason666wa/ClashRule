@@ -1,0 +1,44 @@
+# 每行填写匹配条件，直连策略在 override.yaml 中指定。
+payload:
+  # Debian
+  - DOMAIN-SUFFIX,debian.org
+
+  # 微软、Windows 更新和网络检测
+  - DOMAIN-SUFFIX,microsoft.com
+  - DOMAIN-SUFFIX,windows.com
+  - DOMAIN-SUFFIX,windowsupdate.com
+  - DOMAIN-SUFFIX,live.com
+  - DOMAIN-SUFFIX,msftconnecttest.com
+  - DOMAIN-SUFFIX,msftncsi.com
+
+  # OneDrive、SharePoint 和 Office
+  - DOMAIN-SUFFIX,1drv.com
+  - DOMAIN-SUFFIX,sharepoint.com
+  - DOMAIN-SUFFIX,office.com
+  - DOMAIN-SUFFIX,office.net
+  - DOMAIN-SUFFIX,microsoftonline.com
+  - DOMAIN-SUFFIX,sfx.ms
+  - DOMAIN-SUFFIX,svc.ms
+  - DOMAIN-SUFFIX,onedrive.com
+
+  # 钉钉
+  - PROCESS-NAME,DingTalk
+  - PROCESS-NAME,DingTalk.exe
+  - PROCESS-NAME,DingTalkBackstage.exe
+  - DOMAIN-SUFFIX,dingtalk.com
+
+  # 微信
+  - PROCESS-NAME,Weixin.exe
+  - PROCESS-NAME,WeChatAppEx.exe
+  - PROCESS-NAME,WeChat.exe
+
+  # 原神国服、国际服游戏进程，以及官网和下载域名
+  - PROCESS-NAME,YuanShen.exe
+  - PROCESS-NAME,GenshinImpact.exe
+  - DOMAIN-SUFFIX,yuanshen.com
+  - DOMAIN-SUFFIX,ys.mihoyo.com
+  - DOMAIN-SUFFIX,genshin.hoyoverse.com
+
+  # 原神国际服官方域名和祈愿记录接口
+  - DOMAIN-SUFFIX,genshinimpact.com
+  - DOMAIN,hk4e-api-os.hoyoverse.com

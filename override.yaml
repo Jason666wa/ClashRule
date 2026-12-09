@@ -1,0 +1,11 @@
+# 在 Clash Party 的「覆写」中导入本文件。直连名单由 Mihomo 每小时更新。
+rule-providers:
+  personal-direct:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/Jason666wa/ClashRule/main/direct.yaml
+    interval: 3600
+
++rules:
+  - RULE-SET,personal-direct,DIRECT
